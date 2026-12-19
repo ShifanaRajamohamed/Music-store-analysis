@@ -1,0 +1,28 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+ehthumbs.db
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Database and pgAdmin local artifacts
+*.log
+*.tmp
+*.bak
+.pgpass
+pgadmin*.log
+
+# Environment files and local secrets
+.env
+.env.*
+
+# Python scratch / cache artifacts
+__pycache__/
+*.py[cod]
+.venv/

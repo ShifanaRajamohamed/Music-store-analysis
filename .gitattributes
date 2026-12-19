@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+*.sql text linguist-detectable=true linguist-language=sql
+*.csv text
+*.md text
+
+*.png binary
+music_store_db_backup binary
